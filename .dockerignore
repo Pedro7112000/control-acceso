@@ -1,0 +1,24 @@
+# Entorno local
+.env
+venv/
+.vscode/
+.git/
+__pycache__/
+*.pyc
+
+# Datos y logs
+storage/
+*.log
+
+# Scripts de prueba y mantenimiento (excluidos para producción)
+test_s3.py
+upload_test.py
+init_db.py
+
+# Docker y despliegue
+Dockerfile
+.dockerignore
+implementation_plan.md
+walkthrough.md
+task.md
+revision_report.md

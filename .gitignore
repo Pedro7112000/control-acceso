@@ -1,0 +1,23 @@
+# Entorno Python y Virtual
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuración y Secretos
+.env
+
+# Datos y Resultados de Investigación (Generados)
+storage/
+temp_uploads/
+resultados_tesis/
+*.log
+HTTP_ERRORS.txt
+CRASH.txt
+
+# IDEs y Editores
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
